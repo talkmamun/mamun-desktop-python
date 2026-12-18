@@ -402,7 +402,7 @@ else:
   
 while True: 
   
-  print("\nMain Menu ")
+  print("\n\nMain Menu ")
   print("    1: add expense,  2: edit expense 3: delete expense  \n" \
         "    4: view all expense,  5: View category wise expense 6: View category wise count 7: view specific category \n" \
         "    8: delete expense(item)  9: Category wise Budget  0/Q: Quit \n\n ")
