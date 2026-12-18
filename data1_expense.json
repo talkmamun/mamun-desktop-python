@@ -1,0 +1,22 @@
+[
+    {
+        "name": "www",
+        "amount": 1300.0,
+        "category": "health"
+    },
+    {
+        "name": "ggg",
+        "amount": 1400.0,
+        "category": "transport"
+    },
+    {
+        "name": "ss",
+        "amount": 1000.0,
+        "category": "transport"
+    },
+    {
+        "name": "hhh",
+        "amount": 1111.0,
+        "category": "shopping"
+    }
+]
